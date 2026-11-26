@@ -1,6 +1,6 @@
 # How to Scrape Google Trends Data With Python
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-trends/blob/main/18-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=how-to-scrape-google-trends-github&transaction_id=102c8d36f7f0d0e5797b8f26152160)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-trends/blob/main/18-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -34,7 +34,7 @@ These are just a few examples. Google Trends data can also help with investment 
 ## 1. Install libraries
 
 For this guide, you'll need the following:
-- Credentials for [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp) – you can claim a **7-day free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/en/);
+- Credentials for [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) – you can claim a **7-day free trial** by registering on the [dashboard](https://dashboard.oxylabs.io/en/);
 - [Python](https://www.python.org/downloads/);
 - [Requests](https://requests.readthedocs.io/en/latest/) library to make requests;
 - [Pandas](https://pandas.pydata.org/docs/index.html) library to manipulate received data.
