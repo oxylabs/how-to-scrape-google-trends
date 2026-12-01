@@ -34,7 +34,7 @@ These are just a few examples. Google Trends data can also help with investment 
 ## 1. Install libraries
 
 For this guide, you'll need the following:
-- Credentials for [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/en/);
+- Credentials for [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877);
 - [Python](https://www.python.org/downloads/);
 - [Requests](https://requests.readthedocs.io/en/latest/) library to make requests;
 - [Pandas](https://pandas.pydata.org/docs/index.html) library to manipulate received data.
