@@ -1,6 +1,6 @@
 # How to Scrape Google Trends Data With Python
 
-[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-trends/blob/main/18-Google-Scraper-API.png)](https://oxylabs.io/products/scraper-api/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://github.com/oxylabs/how-to-scrape-google-trends/blob/main/18-Google-Scraper-API.png)](https://oxylabs.io/products/web-api/scrape/serp/google?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -22,7 +22,7 @@
 - [Learn more](#learn-more)
 - [Contacts](#contacts)
 
-This article provides step-by-step instructions on how to get Google Trends data with Python and [SERP Scraper API](https://developers.oxylabs.io/scraper-apis/web-scraper-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) (a part of Web Scraper API), which requires a **paid subscription**. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+This article provides step-by-step instructions on how to get Google Trends data with Python and Oxylabs’ [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877), which requires a **paid subscription**. To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 
 
@@ -36,6 +36,8 @@ range or the region and the whole curve rescales.
 That makes Trends useful for comparing terms against each other and for spotting direction, and
 poor for anything that needs absolute counts. The tutorial below collects the series with Python so
 you can store it, compare terms and chart them yourself.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) instead.
 
 ## Why scrape Google Trends data?
 Here are some of the uses for scraped Google Trends data:
@@ -51,7 +53,7 @@ These are just a few examples. Google Trends data can also help with investment 
 ## 1. Install libraries
 
 For this guide, you'll need the following:
-- Credentials for [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877);
+- Credentials for [SERP Scraper API](https://oxylabs.io/products/web-api/scrape/serp?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877) – register on the [dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-google-trends&groupid=877);
 - [Python](https://www.python.org/downloads/);
 - [Requests](https://requests.readthedocs.io/en/latest/) library to make requests;
 - [Pandas](https://pandas.pydata.org/docs/index.html) library to manipulate received data.
